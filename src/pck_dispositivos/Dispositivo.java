@@ -15,7 +15,7 @@ public class Dispositivo implements Serializable{
     protected String modelo; 
     protected String sistemaOperativo;
     protected float peso;
-    protected float precio;
+    protected float precio;//
 
     public Dispositivo() {
         this(null,null,null,null,0.0f,0.0f);
